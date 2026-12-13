@@ -10,21 +10,14 @@ class GigFlowApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: Colors.indigo,
-        ),
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
       ),
       home: Scaffold(
-        appBar: AppBar(
-          title: const Text('GigFlow'),
-        ),
+        appBar: AppBar(title: const Text('GigFlow')),
         body: const Center(
           child: Text(
             'Welcome to GigFlow',
-            style: TextStyle(
-              fontSize: 24,
-              fontWeight: FontWeight.bold,
-            ),
+            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
           ),
         ),
       ),
