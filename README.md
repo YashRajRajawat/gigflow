@@ -12,6 +12,14 @@ Developed as part of the Whatbytes Flutter Developer Internship assignment.
 ![Riverpod](https://img.shields.io/badge/State%20Management-Riverpod-635BDB)
 ![Tests](https://img.shields.io/badge/Tests-29%20Passing-brightgreen)
 
+## Download
+
+Download the latest Android APK from the
+[GitHub Releases](YOUR_RELEASE_URL) page.
+
+Install the APK on your Android device to try GigFlow
+without setting up the Flutter development environment.
+
 ## Features
 
 ### User Authentication
