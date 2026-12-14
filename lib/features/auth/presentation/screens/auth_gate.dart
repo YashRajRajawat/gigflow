@@ -20,6 +20,16 @@ class _AuthGateState extends ConsumerState<AuthGate> {
   Widget build(BuildContext context) {
     final authState = ref.watch(authStateProvider);
 
+    ref.listen(authStateProvider, (previous, next) {
+      if (previous?.asData?.value != null &&
+          next.asData != null &&
+          next.asData?.value == null) {
+        setState(() {
+          _showRegister = false;
+        });
+      }
+    });
+
     return authState.when(
       loading: () {
         return const Scaffold(body: Center(child: CircularProgressIndicator()));
