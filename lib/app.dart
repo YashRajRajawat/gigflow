@@ -1,5 +1,8 @@
 import 'package:material_ui/material_ui.dart';
 
+import 'core/theme/app_theme.dart';
+import 'features/auth/presentation/screens/auth_gate.dart';
+
 class GigFlowApp extends StatelessWidget {
   const GigFlowApp({super.key});
 
@@ -8,19 +11,8 @@ class GigFlowApp extends StatelessWidget {
     return MaterialApp(
       title: 'GigFlow',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
-      ),
-      home: Scaffold(
-        appBar: AppBar(title: const Text('GigFlow')),
-        body: const Center(
-          child: Text(
-            'Welcome to GigFlow',
-            style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
-          ),
-        ),
-      ),
+      theme: AppTheme.lightTheme,
+      home: const AuthGate(),
     );
   }
 }
