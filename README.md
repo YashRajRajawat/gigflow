@@ -15,7 +15,7 @@ Developed as part of the Whatbytes Flutter Developer Internship assignment.
 ## Download
 
 Download the latest Android APK from the
-[GitHub Releases](YOUR_RELEASE_URL) page.
+[GitHub Releases](https://github.com/YashRajRajawat/gigflow/releases/tag/v1.0.0) page.
 
 Install the APK on your Android device to try GigFlow
 without setting up the Flutter development environment.
